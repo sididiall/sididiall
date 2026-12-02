@@ -22,11 +22,13 @@ Sprints de 2 semaines, cadrage en 48 h, démo à chaque fin de sprint.
 
 ## Projets
 
-- **agentic-os-replica** — poste de pilotage d'agents : consommation réelle,
-  contrats de test, API HTTP.
-- **prompt-reformulateur** — extension qui reformule une demande en prompt
-  structuré, testée sur la vitesse et la fidélité du format.
-- **neotechlab** — socle du studio : site, CRM et automatisations internes.
+- **[agentic-os-replica](https://github.com/sididiall/agentic-os-replica)** — poste de
+  pilotage d'agents : consommation réelle par agent, contrats de test, API HTTP.
+- **[prompt-reformulateur](https://github.com/sididiall/prompt-reformulateur)** —
+  extension qui reformule une demande en prompt structuré, testée sur la vitesse
+  et la fidélité du format.
+- **neotechlab** — socle du studio : site, CRM et automatisations internes
+  (dépôt privé).
 
 ## Contact
 
