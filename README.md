@@ -32,4 +32,4 @@ Sprints de 2 semaines, cadrage en 48 h, démo à chaque fin de sprint.
 
 ## Contact
 
-Site : https://neotechlab.tech · GitHub : @sididall
+Site : https://neotechlab.tech · GitHub : @sididiall
