@@ -53,9 +53,6 @@ Plus de 20 projets livrés en France et au Mali, avec le code remis au client à
 **Résultat :** des e-mails qui arrivent, des outils cloud adoptés, des équipes formées et beaucoup moins d'interventions techniques.
 
 ### IP Sciences Mali · plateforme de formation en ligne · [ipsciences-mali.net](https://ipsciences-mali.net)
-
-<a href="https://ipsciences-mali.net"><img src="https://sididiall.neotechlab.tech/shots/portfolio/ipsciences.webp" alt="Capture de la plateforme IP Sciences Mali" width="100%"></a>
-
 **Le besoin :** publier des cours, gérer les accès des apprenants et suivre leur progression.
 
 **Ce que j'ai livré :** plateforme Laravel 12 avec migrations versionnées, comptes et récupération d'accès, catalogue de cours par module et par niveau, rôles apprenant, formateur et administration, inscriptions, suivi de progression, notifications, déploiement, sauvegardes et passation.
@@ -70,9 +67,6 @@ Plus de 20 projets livrés en France et au Mali, avec le code remis au client à
 **Résultat :** une présence en ligne et toutes les demandes centralisées dans un seul outil.
 
 ### Neotech Lab · mon studio · [neotechlab.tech](https://neotechlab.tech)
-
-<a href="https://neotechlab.tech"><img src="https://sididiall.neotechlab.tech/shots/portfolio/neotechlab.webp" alt="Capture du site Neotech Lab" width="100%"></a>
-
 **Ce que j'ai construit :** l'identité de marque complète (nom, logo, palette, typographie, ton, déclinaisons web, print et réseaux), le site vitrine, un portail client authentifié (suivi des projets, devis et échanges), les outils commerciaux et l'hébergement industrialisé (VPS, conteneurs, pipelines, e-mail authentifié, certificats, sauvegardes).
 
 **Stack :** Next.js, React, TypeScript, Drizzle ORM, PostgreSQL, Docker.
