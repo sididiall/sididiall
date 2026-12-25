@@ -126,6 +126,15 @@ Je ne fais pas que livrer des outils à mes clients : je travaille moi-même ave
 ### Une équipe d'agents spécialisés
 Sur OpenCode, chaque agent a un rôle précis : **architecte, backend, frontend, DevOps, QA, relecteur, documentation**, plus une équipe d'assistants (code, ops, recherche, support). Ils partagent des skills maison (identité de marque, design system, bannières) et des serveurs MCP (Figma, Chrome DevTools).
 
+### Jarvis : mon assistant de pilotage
+Jarvis est l'assistant qui me sert de tour de contrôle, dans l'esprit d'un mission control ou d'un claw controller : il suit ce que font mes agents, me remonte ce qui demande mon attention et m'aide à décider quoi leur confier.
+
+- **Cerveaux Obsidian :** des bases de connaissances en Markdown où vivent mes notes, mes décisions et le contexte de chaque projet, que mes agents peuvent consulter
+- **Mods et extensions :** des ajouts installés sur mes outils d'agents (OpenCode, OpenChamber), comme le routage automatique entre modèles avec observabilité, des garde-fous de workflow et le reformulateur de prompts
+
+### En préparation : des agents de code qui travaillent ensemble
+Je prépare un système où plusieurs agents de code différents se répartissent le travail sur un même projet : **Codex, Claude Code, OpenChamber, Hermes** et d'autres. Chacun prend la part qu'il fait le mieux, et le tout tourne en local, puisque la mémoire de ma machine le permet.
+
 ### Le poste de pilotage
 **[agentic-os-replica](https://github.com/sididiall/agentic-os-replica)** affiche ce que font mes agents et ce qu'ils coûtent : consommation par agent, par session et par modèle, kanban des tâches, API en lecture seule, 75 tests.
 
@@ -246,6 +255,8 @@ For 10 years I have been shipping production software, first in a digital agency
 - **Vega Distrib** ([vegadistrib.com](https://vegadistrib.com)): product catalog, quote requests and a tracking back office
 - **DJO GROUP** (in progress): group website, DJO MINING online store, shared API, multi-site stock management and an offline-first sales app, specified in 274 requirements
 - **My own agent system**: RAG agent on pgvector, LangGraph orchestration, multi-provider LLM router, Docker sandbox, and a team of specialized OpenCode agents
+- **Jarvis**: my own control-tower assistant, in the spirit of a mission control, backed by Obsidian knowledge bases and custom mods on my agent tools
+- **Coming next**: different coding agents (Codex, Claude Code, OpenChamber, Hermes) sharing the work on the same project, running locally
 
 **Background**
 Neotech Lab founder since 2023 · freelance since 2020 · FAMIB, Bamako (2020 to 2021) · YABAWT digital agency, Bordeaux (2016 to 2019) · Master's degree in IT Architecture and Information Systems, Ynov Campus Bordeaux (2018) · French fluent, professional English (TOEIC 2018)
