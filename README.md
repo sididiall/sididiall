@@ -9,6 +9,10 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-sididiall.neotechlab.tech-0A66C2?style=flat-square)](https://sididiall.neotechlab.tech)
 [![Neotech Lab](https://img.shields.io/badge/Studio-neotechlab.tech-111111?style=flat-square)](https://neotechlab.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sidi%20Diall-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sidi-diall-31658b58)
+[![LinkedIn Neotech Lab](https://img.shields.io/badge/LinkedIn-Neotech%20Lab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/146294925)
+[![Facebook](https://img.shields.io/badge/Facebook-Neotech%20Lab-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/1391596734034342)
+[![Instagram](https://img.shields.io/badge/Instagram-neotechlab.tech-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/neotechlab.tech)
+[![TikTok](https://img.shields.io/badge/TikTok-neotechlab.tech-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@neotechlab.tech)
 [![Upwork](https://img.shields.io/badge/Upwork-Freelance-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ddb3522b45a6f50e)
 [![CV](https://img.shields.io/badge/CV-PDF-555555?style=flat-square)](https://sididiall.neotechlab.tech/cv/out/cv-sidi-diall.pdf)
 
@@ -133,4 +137,5 @@ Décrivez-moi votre besoin, je vous réponds rapidement.
 - Studio : [neotechlab.tech](https://neotechlab.tech) · [études de cas](https://neotechlab.tech/cas) · [méthodologie](https://neotechlab.tech/methodologie) · [contact](https://neotechlab.tech/contact)
 - LinkedIn : [Sidi Diall](https://www.linkedin.com/in/sidi-diall-31658b58)
 - Upwork : [profil freelance](https://www.upwork.com/freelancers/~01ddb3522b45a6f50e)
+- Réseaux Neotech Lab : [LinkedIn](https://www.linkedin.com/company/146294925) · [Facebook](https://www.facebook.com/1391596734034342) · [Instagram](https://www.instagram.com/neotechlab.tech) · [TikTok](https://www.tiktok.com/@neotechlab.tech)
 - E-mail : contact@neotechlab.tech
