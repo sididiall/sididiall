@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://neotechlab.tech"><img src="https://neotechlab.tech/brand/neotech-logo-horiz.png" alt="Neotech Lab" width="360"></a>
+  <a href="https://neotechlab.tech"><img src="assets/neotech-logo-fond-blanc.png" alt="Neotech Lab" width="380"></a>
 </p>
 
 # Sidi Diall · Neotech Lab
