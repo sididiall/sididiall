@@ -53,6 +53,9 @@ Plus de 20 projets livrés en France et au Mali, avec le code remis au client à
 **Résultat :** des e-mails qui arrivent, des outils cloud adoptés, des équipes formées et beaucoup moins d'interventions techniques.
 
 ### IP Sciences Mali · plateforme de formation en ligne · [ipsciences-mali.net](https://ipsciences-mali.net)
+
+<a href="https://ipsciences-mali.net"><img src="https://sididiall.neotechlab.tech/shots/portfolio/ipsciences.webp" alt="Capture de la plateforme IP Sciences Mali" width="100%"></a>
+
 **Le besoin :** publier des cours, gérer les accès des apprenants et suivre leur progression.
 
 **Ce que j'ai livré :** plateforme Laravel 12 avec migrations versionnées, comptes et récupération d'accès, catalogue de cours par module et par niveau, rôles apprenant, formateur et administration, inscriptions, suivi de progression, notifications, déploiement, sauvegardes et passation.
@@ -67,9 +70,25 @@ Plus de 20 projets livrés en France et au Mali, avec le code remis au client à
 **Résultat :** une présence en ligne et toutes les demandes centralisées dans un seul outil.
 
 ### Neotech Lab · mon studio · [neotechlab.tech](https://neotechlab.tech)
+
+<a href="https://neotechlab.tech"><img src="https://sididiall.neotechlab.tech/shots/portfolio/neotechlab.webp" alt="Capture du site Neotech Lab" width="100%"></a>
+
 **Ce que j'ai construit :** l'identité de marque complète (nom, logo, palette, typographie, ton, déclinaisons web, print et réseaux), le site vitrine, un portail client authentifié (suivi des projets, devis et échanges), les outils commerciaux et l'hébergement industrialisé (VPS, conteneurs, pipelines, e-mail authentifié, certificats, sauvegardes).
 
 **Stack :** Next.js, React, TypeScript, Drizzle ORM, PostgreSQL, Docker.
+
+### DJO GROUP · plateforme numérique de groupe · en cours
+**Le besoin :** réunir sur une seule plateforme le site du groupe, la boutique en ligne de sa filiale DJO MINING et l'outil de terrain de ses commerciaux.
+
+**Ce que je construis :**
+- site vitrine du groupe, sur deux domaines, avec identité, référencement et plusieurs langues
+- boutique DJO MINING : catalogue, prix, panier, commandes et suivi, comptes professionnels, devis et factures, administration
+- API commune avec règles métier centralisées, authentification, droits, idempotence et journalisation
+- gestion des stocks par site : mouvements, réservations, alertes et journal
+- application interne des commerciaux qui fonctionne hors réseau, avec une file d'envoi
+- moyens de paiement, présence en ligne sur cinq réseaux et Google Business Profile
+
+**Comment :** cadrage, cahier des charges, PRD de **274 exigences** en 21 domaines, TRD, maquettes et plan de gestion de projet, puis **292 tâches** suivies dans Jira, chacune reliée à son exigence.
 
 ### FAMIB · organisme de recherche, Bamako
 Application de recherche documentaire pour un organisme de recherche pluridisciplinaire, en PHP et MySQL : architecture, composants, modélisation SQL et fonctions de recherche. Livrée et utilisée en interne, avec un socle de données réutilisable.
@@ -130,6 +149,14 @@ Sur OpenCode, chaque agent a un rôle précis : **architecte, backend, frontend,
 ---
 
 ## Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,php,py,cs,java,html,css&perline=16" alt="Langages">
+  <br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,bootstrap,nodejs,express,laravel,graphql&perline=16" alt="Frameworks">
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,sqlite,docker,linux,nginx,git,github,bitbucket,vercel,wordpress&perline=16" alt="Données et infrastructure">
+</p>
 
 | Domaine | Outils |
 | --- | --- |
@@ -192,6 +219,40 @@ Le dossier complet est en ligne : [CV](https://sididiall.neotechlab.tech/cv/out/
 
 - **[agentic-os-replica](https://github.com/sididiall/agentic-os-replica)** : poste de pilotage d'agents sur OpenCode, lecture seule, 75 tests
 - **[prompt-reformulateur](https://github.com/sididiall/prompt-reformulateur)** : extension OpenChamber qui transforme une demande brute en prompt structuré, 158 tests
+
+---
+
+## English version
+
+<details>
+<summary><b>Read the profile in English</b></summary>
+
+<br>
+
+**Sidi Diall, full stack freelance developer, IT architect and founder of [Neotech Lab](https://neotechlab.tech).**
+For 10 years I have been shipping production software, first in a digital agency in Bordeaux, France, then independently from Bamako, Mali, for clients in Africa and Europe, on site or remotely. 20+ projects delivered, with 100% of the source code handed over to the client.
+
+**What I build**
+- Custom business applications: back offices with accounts, roles, data and exports, SaaS platforms and MVPs delivered in sprints
+- AI agents and automation: document extraction, quotes and invoices, email triage, ticket qualification, always with human validation before anything is sent
+- API, CRM and ERP integrations that end manual re-entry
+- Servers and DevOps: Linux VPS, Docker, CI/CD, TLS, DNS, authenticated email (SPF, DKIM, DMARC), Microsoft 365
+- Showcase websites and e-commerce with technical SEO and long-term maintenance
+
+**Selected work**
+- **SITCO** (logistics, [sitco.global](https://sitco.global)): showcase site, logistics requests, shipment tracking and an operations back office
+- **GRM RH** (HR consulting): external technical lead for the website, VPS, email deliverability, Microsoft 365 and staff training
+- **IP Sciences Mali** ([ipsciences-mali.net](https://ipsciences-mali.net)): Laravel 12 e-learning platform with roles, course catalog and progress tracking
+- **Vega Distrib** ([vegadistrib.com](https://vegadistrib.com)): product catalog, quote requests and a tracking back office
+- **DJO GROUP** (in progress): group website, DJO MINING online store, shared API, multi-site stock management and an offline-first sales app, specified in 274 requirements
+- **My own agent system**: RAG agent on pgvector, LangGraph orchestration, multi-provider LLM router, Docker sandbox, and a team of specialized OpenCode agents
+
+**Background**
+Neotech Lab founder since 2023 · freelance since 2020 · FAMIB, Bamako (2020 to 2021) · YABAWT digital agency, Bordeaux (2016 to 2019) · Master's degree in IT Architecture and Information Systems, Ynov Campus Bordeaux (2018) · French fluent, professional English (TOEIC 2018)
+
+**How I work:** 48-hour scoping, two-week sprints with a demo at the end of each, monitored production, full code ownership for the client.
+
+</details>
 
 ---
 
