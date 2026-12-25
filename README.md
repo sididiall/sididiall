@@ -31,18 +31,63 @@ _Full stack freelance developer and IT architect, founder of Neotech Lab. 10 yea
 
 ## Réalisations
 
-Une sélection de projets livrés. Le code des clients reste privé, les sites sont en ligne.
+Plus de 20 projets livrés en France et au Mali, avec le code remis au client à chaque mission. Le code des clients reste privé, voici ce que j'ai construit.
 
-| Projet | Client | Ce que j'ai construit | Lien |
-| --- | --- | --- | --- |
-| **IP Sciences Mali** | Organisme de formation | Plateforme Laravel 12 : comptes avec récupération, catalogue de cours et modules, rôles apprenant, formateur et admin, suivi de progression, notifications | [ipsciences-mali.net](https://ipsciences-mali.net) |
-| **Neotech Lab** | Mon studio | Site vitrine et portail client authentifié (suivi des projets, devis, échanges), formulaires avec notifications, base PostgreSQL sauvegardée, déploiement et supervision sur VPS | [neotechlab.tech](https://neotechlab.tech) |
-| **SITCO** | Transport et logistique, Bamako | Site vitrine, pages de services, back-office des demandes avec suivi de statut, formulaires de devis reliés au back-office | [sitco.global](https://sitco.global) |
-| **Vega Distrib** | Distribution de produits | Catalogue par famille et référence, parcours de demande de devis, SEO par catégorie, images optimisées pour le mobile | [vegadistrib.com](https://vegadistrib.com) |
-| **Magic Garden** | Crèche et école maternelle, Bamako | Site vitrine, pages par tranche d'âge, galerie photo, formulaire de préinscription, SEO local, domaine et certificat | [magicgardenbko.com](https://magicgardenbko.com) |
-| **OthentiC** | Location de décor événementiel | Catalogue produits avec recherche, parcours de demande de location avec dates et récapitulatif, formulaires de devis, SEO | [othentic.fr](https://othentic.fr) |
-| **GRB Bénin** | Cabinet de conseil RH | Site vitrine, références et méthodologie, parcours candidat avec dépôt de CV, prise de rendez-vous | [détails](https://sididiall.neotechlab.tech/missions.html#grb-benin) |
-| **GRM RH** | Cabinet RH | Responsable technique : serveur, déploiement, délivrabilité des e-mails (DNS, SPF, DKIM), cloud Microsoft (comptes, partage, sauvegardes), sécurité des accès, formation des équipes | – |
+### SITCO · transport et logistique · [sitco.global](https://sitco.global)
+**Le besoin :** présenter la plateforme et faire passer l'essentiel des services en ligne.
+
+**Ce que j'ai livré :** site vitrine, création et gestion des demandes logistiques, suivi des expéditions, back-office des opérations, formulaires de devis reliés au back-office. Contenus et navigation structurés pour que l'équipe commerciale présente la plateforme sans support en plus.
+
+**Résultat :** la plupart des services logistiques passent par le site, et un back-office unique remplace les échanges manuels.
+
+### GRM RH · conseil en ressources humaines
+**Le besoin :** un site vitrine, mais surtout une infrastructure fiable et une équipe autonome.
+
+**Ce que j'ai livré, comme responsable technique externe :**
+- site vitrine (offres, références, contact) sous WordPress
+- serveur VPS : mise en place, configuration, déploiement et supervision
+- messagerie professionnelle : enregistrements DNS, authentification SPF et DKIM, délivrabilité
+- Microsoft 365 : comptes, partage de fichiers, sauvegardes, sécurité des accès
+- formation des équipes et procédures écrites pour que le cabinet gère seul son infrastructure
+
+**Résultat :** des e-mails qui arrivent, des outils cloud adoptés, des équipes formées et beaucoup moins d'interventions techniques.
+
+### IP Sciences Mali · plateforme de formation en ligne · [ipsciences-mali.net](https://ipsciences-mali.net)
+**Le besoin :** publier des cours, gérer les accès des apprenants et suivre leur progression.
+
+**Ce que j'ai livré :** plateforme Laravel 12 avec migrations versionnées, comptes et récupération d'accès, catalogue de cours par module et par niveau, rôles apprenant, formateur et administration, inscriptions, suivi de progression, notifications, déploiement, sauvegardes et passation.
+
+**Résultat :** une plateforme en production que l'équipe pédagogique gère en autonomie.
+
+### Vega Distrib · distribution de produits · [vegadistrib.com](https://vegadistrib.com)
+**Le besoin :** présenter l'activité et gérer les demandes de distribution en ligne.
+
+**Ce que j'ai livré :** catalogue par famille et par référence, secteurs servis, parcours de demande avec back-office de suivi, SEO par catégorie, images compressées et chargement différé pour le mobile, hébergement et maintenance.
+
+**Résultat :** une présence en ligne et toutes les demandes centralisées dans un seul outil.
+
+### Neotech Lab · mon studio · [neotechlab.tech](https://neotechlab.tech)
+**Ce que j'ai construit :** l'identité de marque complète (nom, logo, palette, typographie, ton, déclinaisons web, print et réseaux), le site vitrine, un portail client authentifié (suivi des projets, devis et échanges), les outils commerciaux et l'hébergement industrialisé (VPS, conteneurs, pipelines, e-mail authentifié, certificats, sauvegardes).
+
+**Stack :** Next.js, React, TypeScript, Drizzle ORM, PostgreSQL, Docker.
+
+### FAMIB · organisme de recherche, Bamako
+Application de recherche documentaire pour un organisme de recherche pluridisciplinaire, en PHP et MySQL : architecture, composants, modélisation SQL et fonctions de recherche. Livrée et utilisée en interne, avec un socle de données réutilisable.
+
+### Autres sites livrés et maintenus
+
+| Site | Client | Ce que j'ai fait |
+| --- | --- | --- |
+| [magicgardenbko.com](https://magicgardenbko.com) | Crèche et école maternelle, Bamako | Site vitrine, galerie, préinscription en ligne, SEO local |
+| [othentic.fr](https://othentic.fr) | Location de décor événementiel | Catalogue avec recherche, demande de location avec dates, devis, SEO |
+| [maisondesados09.fr](https://maisondesados09.fr) | Maison des ados de l'Ariège | Site éditorial et formulaire de contact pour les familles |
+| [rentinfo.fr](https://rentinfo.fr) | Location de matériel informatique | Catalogue et parcours de devis |
+| [coff.fr](https://coff.fr) | Gestion de patrimoine | Site vitrine |
+| [best-place.fr](https://best-place.fr) | Présentation d'activité | Site vitrine |
+| [academie-younus.com](https://academie-younus.com) | Académie Younus | Site livré et maintenu |
+| [agcentrale.com](https://agcentrale.com) | Client direct | Site livré et maintenu |
+| [monwish.ca](https://monwish.ca) | Client direct | Site livré et maintenu |
+| [GRB Bénin](https://sididiall.neotechlab.tech/missions.html#grb-benin) | Cabinet de conseil RH | Site vitrine, parcours candidat avec dépôt de CV, prise de rendez-vous |
 
 Toutes les missions sont détaillées sur **[sididiall.neotechlab.tech/missions](https://sididiall.neotechlab.tech/missions.html)**.
 
@@ -88,24 +133,46 @@ Sur OpenCode, chaque agent a un rôle précis : **architecte, backend, frontend,
 
 | Domaine | Outils |
 | --- | --- |
-| Langages | TypeScript, JavaScript, PHP, Python, SQL |
-| Front-end | React, Next.js (rendu serveur) |
-| Back-end | Node.js, Fastify, Laravel 12, Drizzle ORM |
-| Données | PostgreSQL, pgvector, Supabase, SQLite |
-| IA et automatisation | LangGraph, RAG, routage multi-modèles, MCP, OpenCode, n8n |
-| Infrastructure | Docker, Linux VPS, nginx, Let's Encrypt, Vercel |
+| Langages | TypeScript, JavaScript, PHP, Python, C#, Java, SQL, HTML, CSS |
+| Front-end | React, Next.js (rendu serveur), Vue, Tailwind, Bootstrap, jQuery |
+| Back-end | Node.js, Express, Fastify, Laravel 12, ASP.NET, JEE, API REST, GraphQL, Drizzle ORM |
+| Données | PostgreSQL, pgvector, MySQL, Supabase, SQLite, NoSQL, modélisation SQL |
+| IA et automatisation | agents autonomes, RAG, LangGraph, routage multi-modèles, MCP, OpenCode, n8n, prompting |
+| Infrastructure | Docker, Linux VPS, nginx, CI/CD, SSL/TLS, DNS, e-mail SPF, DKIM et DMARC, Microsoft 365, Vercel |
 | CMS et e-commerce | WordPress, PrestaShop |
-| Qualité | tests unitaires et d'intégration, revue de code, documentation technique |
+| Outils et méthode | Git, GitHub, Bitbucket, Scrum, SEO technique, audits de performance |
 
 ---
 
 ## Parcours
 
-- **Neotech Lab**, fondateur, Bamako et à distance : studio de développement sur mesure, automatisation et agents IA
-- **Freelance**, Bamako : SITCO, Vega Distrib, IP Sciences Mali, Magic Garden, GRB Bénin, GRM RH
-- **FAMIB**, développeur web, Bamako, 2020 à 2021 : socle technique des applications internes, modélisation des données, conventions de code et de revue, documentation
-- **YABAWT**, agence de stratégie digitale, Bordeaux, 2016 à 2019 : sites clients sous WordPress, intégration, SEO, tests, audit de sécurité transverse avec plan de corrections
-- **Master Architecte Informatique et Systèmes d'Information**, INGESUP Bordeaux Ynov Campus, 2018
+### Neotech Lab · fondateur, développeur full stack · à distance · depuis 2023
+- Studio indépendant : identité de marque, applications web sur mesure, automatisation des processus et agents IA pour PME et startups
+- Agents IA et workflows agentiques pour la prospection, la qualification de leads, les boutiques en ligne et les relances, avec RAG sur les documents du client et validation humaine
+- 8 sites clients en production (WordPress, PrestaShop, Laravel), front-end, back-end, hébergement et SEO technique, avec des pages chargées en moins de 2 secondes
+- Gestion de projet de bout en bout : devis, cadrage, livraison et formation des clients
+
+### Développeur full stack indépendant · Bamako · depuis 2020
+- Missions directes pour des PME et des indépendants : sites vitrines, boutiques en ligne, hébergement et SEO
+- Clients récurrents, avec des sites maintenus sur plusieurs années
+
+### FAMIB · développeur web · Bamako · 2020 à 2021
+- Application de recherche documentaire pour un organisme de recherche pluridisciplinaire (PHP, SQL, MySQL)
+- Socle technique des applications internes, modélisation des données, conventions de code et de revue, documentation
+
+### YABAWT · intégrateur, designer et développeur web · Bordeaux · 2016 à 2019
+- Agence de stratégie digitale : plusieurs sites livrés chaque année pour des clients variés
+- Accompagnement hebdomadaire des développeurs web de l'agence sur les bonnes pratiques
+- Templates front-end et composants réutilisables, outils de production, maintenance et mises à jour en lien direct avec les clients
+- Référencement naturel et suivi des positions, audit de sécurité transverse avec plan de corrections
+
+### Formation
+- **Master Architecte Informatique et Systèmes d'Information**, Ynov Campus Bordeaux, 2018
+- **Bachelor Architecte Informatique et Systèmes d'Information**, INGESUP Bordeaux, 2016
+- **Baccalauréat ES**, Lycée Guebre Mariam, Addis-Abeba, 2013
+
+### Langues
+Français courant · anglais professionnel (TOEIC 2018)
 
 Le dossier complet est en ligne : [CV](https://sididiall.neotechlab.tech/cv/out/cv-sidi-diall.pdf) · [dossier de présentation](https://sididiall.neotechlab.tech/dossier/out/dossier-sidi-diall.pdf).
 
